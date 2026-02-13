@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab Exam</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #ffffff;
+            padding: 40px 20px;
+        }
+
+        .social-card {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 50px 60px;
+            border-radius: 25px;
+            text-align: center;
+        }
+
+        .photo-container {
+            width: 200px;
+            height: 200px;
+            margin: 0 auto 25px;
+            border-radius: 50%;
+            overflow: hidden;
+        }
+
+        .photo-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        h1 {
+            font-size: 32px;
+            margin-bottom: 40px;
+        }
+
+        .socials {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .social-link {
+            width: 100%;
+            max-width: 600px;
+            padding: 18px 22px;
+            border-radius: 18px;
+            text-decoration: none;
+            color: #000;
+            background: #fffefe;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            transition: transform 0.3s ease, background 0.3s ease;
+        }
+
+        .icon {
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            background: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .icon img {
+            width: 32px;
+            height: 32px;
+            object-fit: contain;
+        }
+
+        .social-text {
+            text-align: left;
+        }
+
+        .social-title {
+            font-size: 18px;
+            font-weight: 700;
+        }
+
+        .social-desc {
+            font-size: 18px;
+            opacity: 0.8;
+        }
+
+        .back-link {
+            margin-top: 50px;
+            display: inline-block;
+            text-decoration: none;
+            font-weight: 600;
+            color: #000;
+        }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="social-card">
+        <div class="photo-container">
+            <img src="Warren.jpg" alt="My Photo">
+        </div>
+
+        <h1>John Warren M.Gilhang</h1>
+
+        <div class="socials">
+            <a class="social-link" href="https://www.facebook.com/share/188Pd9FMGF/" target="_blank">
+                <div class="icon">
+                    <img src="Facebook.jpg" alt="Facebook">
+                </div>
+                <div class="social-text">
+                    <div class="social-title">Facebook</div>
+                    <div class="social-desc">Discover more on my Facebook Reels!</div>
+                </div>
+            </a>
+
+            <a class="social-link" href="https://www.instagram.com/waarrennnn?igsh=NHRjdXN3ZXB2ajNq" target="_blank">
+                <div class="icon">
+                    <img src="Instagram.png" alt="Instagram">
+                </div>
+                <div class="social-text">
+                    <div class="social-title">Instagram</div>
+                    <div class="social-desc">Follow my adventures on Instagram!</div>
+                </div>
+            </a>
+
+            <a class="social-link" href="https://x.com/JohnWar58356985" target="_blank">
+                <div class="icon">
+                    <img src="Twitter.png" alt="Twitter">
+                </div>
+                <div class="social-text">
+                    <div class="social-title">Twitter / X</div>
+                    <div class="social-desc">Join the conversation on Twitter!</div>
+                </div>
+            </a>
+
+            <a class="social-link" href="https://github.com/20260173-gilhang" target="_blank">
+                <div class="icon">
+                    <img src="GitHub.png" alt="GitHub">
+                </div>
+                <div class="social-text">
+                    <div class="social-title">GitHub</div>
+                    <div class="social-desc">Connect professionally on GitHub!</div>
+                </div>
+            </a>
+
+            <a class="social-link" href="https://youtube.com/@warren6340?si=UdQw_yEayoHPQaCY" target="_blank">
+                <div class="icon">
+                    <img src="YouTube.png" alt="YouTube">
+                </div>
+                <div class="social-text">
+                    <div class="social-title">YouTube</div>
+                    <div class="social-desc">Dive deeper into my projects on YouTube!</div>
+                </div>
+            </a>
+
+            
+        </div>
+
+    </div>
+</body>
+</html>
